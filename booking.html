@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Book Your Stay — Cala Serena Resort & Spa</title>
+<meta name="description" content="Check live availability and reserve your room at Cala Serena — pick your dates on the calendar, choose a room, and confirm instantly." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <strong>Cala Serena</strong>
+    <span>Cliffside Resort &amp; Spa</span>
+  </a>
+  <nav class="main-nav" id="main-nav">
+    <a href="index.html">Home</a>
+    <a href="rooms.html">Rooms &amp; Suites</a>
+    <a href="amenities.html">Amenities</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="booking.html" class="active btn btn-outline" style="padding:11px 24px;">Book Now</a>
+  </nav>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<section class="hero page-hero" style="background-image:url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1920&auto=format&fit=crop');">
+  <div class="hero-content">
+    <p class="eyebrow">Reservations</p>
+    <h1>Book your stay</h1>
+    <p>Select your dates on the calendar, choose your room, and reserve in under two minutes. No payment is taken on this demo — just a confirmed hold.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div id="booking-form-wrap" class="booking-layout">
+
+      <div class="booking-panel reveal">
+        <h3>1. Choose Your Dates</h3>
+        <p class="panel-sub">Click a start date, then an end date on the calendar. Greyed-out dates are already reserved.</p>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="checkin-display">Check-in</label>
+            <input type="text" id="checkin-display" placeholder="Select date" readonly />
+          </div>
+          <div class="field">
+            <label for="checkout-display">Check-out</label>
+            <input type="text" id="checkout-display" placeholder="Select date" readonly />
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="guests-select">Guests</label>
+            <select id="guests-select">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="room-select">Room Type</label>
+            <select id="room-select">
+              <option value="horizon">Ocean Horizon Suite — $420/night</option>
+              <option value="garden">Garden Terrace Room — $290/night</option>
+              <option value="terrazza">Terrazza Family Suite — $540/night</option>
+              <option value="grotto">Grotto Pool Villa — $780/night</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="calendar-wrap" id="calendar">
+          <div class="calendar-head">
+            <h4 id="cal-month-label">Month Year</h4>
+            <div class="calendar-nav">
+              <button id="cal-prev" type="button" aria-label="Previous month">&#8249;</button>
+              <button id="cal-next" type="button" aria-label="Next month">&#8250;</button>
+            </div>
+          </div>
+          <div class="calendar-grid" id="calendar-grid" role="grid" aria-label="Availability calendar"></div>
+          <div class="calendar-legend">
+            <span><i class="legend-dot available"></i> Available</span>
+            <span><i class="legend-dot selected"></i> Selected</span>
+            <span><i class="legend-dot unavailable"></i> Sold Out</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="summary-panel reveal">
+        <h3>Booking Summary</h3>
+        <div class="summary-room">
+          <img id="summary-room-img" src="https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=300&auto=format&fit=crop" alt="Selected room" />
+          <div>
+            <div class="name" id="summary-room-name">Ocean Horizon Suite</div>
+            <div class="sub" id="summary-room-sub">Cliffside · Sea View</div>
+          </div>
+        </div>
+
+        <div class="summary-line"><span>Check-in</span><strong id="summary-checkin">—</strong></div>
+        <div class="summary-line"><span>Check-out</span><strong id="summary-checkout">—</strong></div>
+        <div class="summary-line"><span>Length of Stay</span><strong id="summary-nights">—</strong></div>
+        <div class="summary-line"><span>Guests</span><strong id="summary-guests">2 guests</strong></div>
+        <div class="summary-line"><span>Rate</span><strong id="summary-rate">$420 / night</strong></div>
+        <div class="summary-line"><span>Taxes &amp; Fees (12%)</span><strong id="summary-taxes">—</strong></div>
+
+        <div class="summary-total">
+          <span>Total</span>
+          <span id="summary-total">$0</span>
+        </div>
+
+        <button id="confirm-booking-btn" class="btn btn-primary btn-block" disabled>Confirm Booking</button>
+        <p class="summary-note">This is a demo booking engine. No payment is processed and no real reservation is made.</p>
+      </div>
+
+    </div>
+
+    <div id="confirm-state" class="confirm-state">
+      <div class="confirm-state-inner" style="max-width:520px;margin:0 auto;background:var(--ocean-deep);border-radius:var(--radius);padding:60px 40px;">
+        <div class="check-badge">&#10003;</div>
+        <h3>Booking Confirmed</h3>
+        <p>A confirmation has been sent to your inbox. Present this reference at check-in.</p>
+        <div class="ref-code" id="ref-code">CS-000000</div>
+        <p id="confirm-summary" style="color:rgba(251,248,242,0.85);"></p>
+        <button id="new-booking-btn" class="btn btn-outline" style="margin-top:20px;">Make Another Booking</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section section--sand section--tight">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Good to Know</p>
+      <h2>Reservation policies</h2>
+    </div>
+    <div class="amenity-grid" style="grid-template-columns:repeat(3,1fr);">
+      <div class="amenity-card reveal">
+        <h3>Flexible Cancellation</h3>
+        <p>Free cancellation up to 7 days before arrival on all standard rates.</p>
+      </div>
+      <div class="amenity-card reveal">
+        <h3>Check-in / Check-out</h3>
+        <p>Check-in from 3:00 PM, check-out by 11:00 AM. Early arrival arranged where possible.</p>
+      </div>
+      <div class="amenity-card reveal">
+        <h3>Best Rate Guarantee</h3>
+        <p>Book direct and we'll match any lower publicly available rate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <strong style="color:var(--sand-light);">Cala Serena</strong>
+          <span>Cliffside Resort &amp; Spa</span>
+        </div>
+        <p>Perched above the turquoise coves of Porto Celeste, Cala Serena is a 42-room retreat where cliffside luxury meets barefoot ease.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PN</a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="booking.html">Book Your Stay</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guest Info</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="booking.html">Reservations</a></li>
+          <li><a href="amenities.html">Spa &amp; Wellness</a></li>
+          <li><a href="gallery.html">Virtual Tour</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Visit</h4>
+        <ul>
+          <li><strong>Address</strong>Via delle Sirene 14, Porto Celeste, Amalfi Coast, Italy</li>
+          <li><strong>Reservations</strong><a href="tel:+390891234567">+39 089 123 4567</a></li>
+          <li><strong>Email</strong><a href="mailto:stay@calaserena.com">stay@calaserena.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="fine-print">&copy; <span id="year"></span> Cala Serena Resort &amp; Spa. Demo website built for portfolio purposes — all content is fictional.</p>
+      <p>Designed &amp; built by Pranav Mohite</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

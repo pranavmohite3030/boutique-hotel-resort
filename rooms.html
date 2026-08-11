@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rooms & Suites — Cala Serena Resort & Spa</title>
+<meta name="description" content="Explore the rooms, suites, and cliffside villas at Cala Serena — every space faces the sea." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <strong>Cala Serena</strong>
+    <span>Cliffside Resort &amp; Spa</span>
+  </a>
+  <nav class="main-nav" id="main-nav">
+    <a href="index.html">Home</a>
+    <a href="rooms.html" class="active">Rooms &amp; Suites</a>
+    <a href="amenities.html">Amenities</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="booking.html" class="btn btn-outline" style="padding:11px 24px;">Book Now</a>
+  </nav>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<section class="hero page-hero" style="background-image:url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1920&auto=format&fit=crop');">
+  <div class="hero-content">
+    <p class="eyebrow">Rooms &amp; Suites</p>
+    <h1>Every room faces the water</h1>
+    <p>From garden-level rooms to a private-pool cliffside villa — 42 spaces, each dressed in linen, limewash, and sea air.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar reveal">
+      <button class="active" data-filter="all">All Rooms</button>
+      <button data-filter="room">Rooms</button>
+      <button data-filter="suite">Suites</button>
+      <button data-filter="family">Family</button>
+      <button data-filter="villa">Villas</button>
+    </div>
+
+    <div data-room-type="room" class="room-detail-card reveal">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=900&auto=format&fit=crop" alt="Garden Terrace Room with outdoor shower" />
+      </div>
+      <div class="card-body">
+        <div class="meta">
+          <span>2 Guests</span>
+          <span>34 m²</span>
+          <span>Garden View</span>
+        </div>
+        <h3>Garden Terrace Room</h3>
+        <p class="desc">Set among lemon trees and bougainvillea just above the pool terrace, these rooms open onto a private outdoor shower and a small sitting nook. Quieter, closer to the gardens, and just as steps from the sea.</p>
+        <div class="amenity-tags">
+          <span>King or Twin Beds</span>
+          <span>Outdoor Rain Shower</span>
+          <span>Air Conditioning</span>
+          <span>Espresso Bar</span>
+        </div>
+        <div class="card-footer">
+          <strong style="font-family:var(--font-display); font-size:1.6rem; color:var(--ocean-deep);">$290 <small style="font-size:0.9rem; color:var(--ink-soft); font-family:var(--font-body);">/ night</small></strong>
+          <a href="booking.html" class="btn btn-primary">Check Availability</a>
+        </div>
+      </div>
+    </div>
+
+    <div data-room-type="suite" class="room-detail-card reverse reveal">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=900&auto=format&fit=crop" alt="Ocean Horizon Suite private terrace" />
+      </div>
+      <div class="card-body">
+        <div class="meta">
+          <span>2 Guests</span>
+          <span>52 m²</span>
+          <span>Sea View</span>
+        </div>
+        <h3>Ocean Horizon Suite</h3>
+        <p class="desc">Our signature suite, carved directly into the cliffside with an oversized private terrace, a stone soaking tub facing the water, and a daybed for slow afternoons watching the fishing boats return.</p>
+        <div class="amenity-tags">
+          <span>Private Terrace</span>
+          <span>Soaking Tub</span>
+          <span>Sea-Facing Daybed</span>
+          <span>Minibar</span>
+        </div>
+        <div class="card-footer">
+          <strong style="font-family:var(--font-display); font-size:1.6rem; color:var(--ocean-deep);">$420 <small style="font-size:0.9rem; color:var(--ink-soft); font-family:var(--font-body);">/ night</small></strong>
+          <a href="booking.html" class="btn btn-primary">Check Availability</a>
+        </div>
+      </div>
+    </div>
+
+    <div data-room-type="family" class="room-detail-card reveal">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=900&auto=format&fit=crop" alt="Terrazza Family Suite interior" />
+      </div>
+      <div class="card-body">
+        <div class="meta">
+          <span>4 Guests</span>
+          <span>78 m²</span>
+          <span>Sea View</span>
+        </div>
+        <h3>Terrazza Family Suite</h3>
+        <p class="desc">Two connecting rooms open onto a shared wraparound terrace built for families — a queen room for the grown-ups, a twin room for the kids, and enough outdoor space that no one feels cooped up.</p>
+        <div class="amenity-tags">
+          <span>Two Bedrooms</span>
+          <span>Wraparound Terrace</span>
+          <span>Kids' Amenity Kit</span>
+          <span>Connecting Doors</span>
+        </div>
+        <div class="card-footer">
+          <strong style="font-family:var(--font-display); font-size:1.6rem; color:var(--ocean-deep);">$540 <small style="font-size:0.9rem; color:var(--ink-soft); font-family:var(--font-body);">/ night</small></strong>
+          <a href="booking.html" class="btn btn-primary">Check Availability</a>
+        </div>
+      </div>
+    </div>
+
+    <div data-room-type="villa" class="room-detail-card reverse reveal">
+      <div class="img-wrap">
+        <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?q=80&w=900&auto=format&fit=crop" alt="Grotto Pool Villa with private plunge pool" />
+      </div>
+      <div class="card-body">
+        <div class="meta">
+          <span>2 Guests</span>
+          <span>95 m²</span>
+          <span>Private Pool</span>
+        </div>
+        <h3>Grotto Pool Villa</h3>
+        <p class="desc">The most private address at Cala Serena. Set apart from the main building and tucked into the cliff face, this villa has its own plunge pool, sun terrace, and a dedicated path down to the cove — ideal for honeymoons and anniversaries.</p>
+        <div class="amenity-tags">
+          <span>Private Plunge Pool</span>
+          <span>Dedicated Cove Path</span>
+          <span>In-Villa Dining</span>
+          <span>Butler Service</span>
+        </div>
+        <div class="card-footer">
+          <strong style="font-family:var(--font-display); font-size:1.6rem; color:var(--ocean-deep);">$780 <small style="font-size:0.9rem; color:var(--ink-soft); font-family:var(--font-body);">/ night</small></strong>
+          <a href="booking.html" class="btn btn-primary">Check Availability</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <p class="eyebrow" style="color:rgba(255,255,255,0.75);">Not Sure Which Room?</p>
+    <h2>Our concierge can help.</h2>
+    <p>Tell us how you're traveling — as a couple, a family, or a group — and we'll match you to the right room.</p>
+    <a href="contact.html" class="btn btn-primary">Ask the Concierge</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <strong style="color:var(--sand-light);">Cala Serena</strong>
+          <span>Cliffside Resort &amp; Spa</span>
+        </div>
+        <p>Perched above the turquoise coves of Porto Celeste, Cala Serena is a 42-room retreat where cliffside luxury meets barefoot ease.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PN</a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="booking.html">Book Your Stay</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guest Info</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="booking.html">Reservations</a></li>
+          <li><a href="amenities.html">Spa &amp; Wellness</a></li>
+          <li><a href="gallery.html">Virtual Tour</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Visit</h4>
+        <ul>
+          <li><strong>Address</strong>Via delle Sirene 14, Porto Celeste, Amalfi Coast, Italy</li>
+          <li><strong>Reservations</strong><a href="tel:+390891234567">+39 089 123 4567</a></li>
+          <li><strong>Email</strong><a href="mailto:stay@calaserena.com">stay@calaserena.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="fine-print">&copy; <span id="year"></span> Cala Serena Resort &amp; Spa. Demo website built for portfolio purposes — all content is fictional.</p>
+      <p>Designed &amp; built by Pranav Mohite</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

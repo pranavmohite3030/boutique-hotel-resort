@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Virtual Tour & Gallery — Cala Serena Resort & Spa</title>
+<meta name="description" content="Take a digital tour of Cala Serena — rooms, pool, private beach, dining, and spa — with a full-screen slideshow viewer." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <strong>Cala Serena</strong>
+    <span>Cliffside Resort &amp; Spa</span>
+  </a>
+  <nav class="main-nav" id="main-nav">
+    <a href="index.html">Home</a>
+    <a href="rooms.html">Rooms &amp; Suites</a>
+    <a href="amenities.html">Amenities</a>
+    <a href="gallery.html" class="active">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="booking.html" class="btn btn-outline" style="padding:11px 24px;">Book Now</a>
+  </nav>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<section class="hero page-hero" style="background-image:url('https://images.unsplash.com/photo-1601918774946-25832a4be0d6?q=80&w=1920&auto=format&fit=crop');">
+  <div class="hero-content">
+    <p class="eyebrow">Virtual Tour</p>
+    <h1>Walk the property, one room at a time</h1>
+    <p>A digital tour of Cala Serena — click any photo for a full-screen slideshow. Use your arrow keys to move between images.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div class="gallery-group reveal">
+      <div class="gallery-group-head">
+        <h2>Rooms &amp; Suites</h2>
+        <span>05 Photos</span>
+      </div>
+      <div class="gallery-grid">
+        <figure class="tall" data-gallery-item data-category="Rooms &amp; Suites" data-caption="Ocean Horizon Suite — private terrace" data-full="https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=600&auto=format&fit=crop" alt="Ocean Horizon Suite private terrace" loading="lazy" />
+        </figure>
+        <figure data-gallery-item data-category="Rooms &amp; Suites" data-caption="Terrazza Family Suite living area" data-full="https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=600&auto=format&fit=crop" alt="Terrazza Family Suite living area" loading="lazy" />
+        </figure>
+        <figure class="wide" data-gallery-item data-category="Rooms &amp; Suites" data-caption="Garden Terrace Room" data-full="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=600&auto=format&fit=crop" alt="Garden Terrace Room" loading="lazy" />
+        </figure>
+        <figure data-gallery-item data-category="Rooms &amp; Suites" data-caption="Grotto Pool Villa" data-full="https://images.unsplash.com/photo-1591088398332-8a7791972843?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?q=80&w=600&auto=format&fit=crop" alt="Grotto Pool Villa" loading="lazy" />
+        </figure>
+        <figure data-gallery-item data-category="Rooms &amp; Suites" data-caption="Suite bathroom, stone soaking tub" data-full="https://images.unsplash.com/photo-1615880484746-a134be9a6ecf?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1615880484746-a134be9a6ecf?q=80&w=600&auto=format&fit=crop" alt="Suite bathroom with stone soaking tub" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+
+    <div class="gallery-group reveal">
+      <div class="gallery-group-head">
+        <h2>Pool &amp; Terrace</h2>
+        <span>04 Photos</span>
+      </div>
+      <div class="gallery-grid">
+        <figure class="wide" data-gallery-item data-category="Pool &amp; Terrace" data-caption="Cliffside infinity pool at golden hour" data-full="https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=600&auto=format&fit=crop" alt="Cliffside infinity pool at golden hour" loading="lazy" />
+        </figure>
+        <figure data-gallery-item data-category="Pool &amp; Terrace" data-caption="Aerial view of the pool terrace" data-full="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=600&auto=format&fit=crop" alt="Aerial view of the pool terrace" loading="lazy" />
+        </figure>
+        <figure class="tall" data-gallery-item data-category="Pool &amp; Terrace" data-caption="Poolside loungers and cabanas" data-full="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=600&auto=format&fit=crop" alt="Poolside loungers and cabanas" loading="lazy" />
+        </figure>
+        <figure data-gallery-item data-category="Pool &amp; Terrace" data-caption="Resort terrace overlooking the coastline" data-full="https://images.unsplash.com/photo-1601918774946-25832a4be0d6?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1601918774946-25832a4be0d6?q=80&w=600&auto=format&fit=crop" alt="Resort terrace overlooking the coastline" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+
+    <div class="gallery-group reveal">
+      <div class="gallery-group-head">
+        <h2>Private Beach</h2>
+        <span>04 Photos</span>
+      </div>
+      <div class="gallery-grid">
+        <figure data-gallery-item data-category="Private Beach" data-caption="Waves along the private cove" data-full="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=600&auto=format&fit=crop" alt="Waves along the private cove" loading="lazy" />
+        </figure>
+        <figure class="wide" data-gallery-item data-category="Private Beach" data-caption="The sheltered cove at Cala Serena" data-full="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600&auto=format&fit=crop" alt="The sheltered cove at Cala Serena" loading="lazy" />
+        </figure>
+        <figure data-gallery-item data-category="Private Beach" data-caption="Beach cabanas and umbrellas" data-full="https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=600&auto=format&fit=crop" alt="Beach cabanas and umbrellas" loading="lazy" />
+        </figure>
+        <figure class="tall" data-gallery-item data-category="Private Beach" data-caption="Reserved loungers along the shore" data-full="https://images.unsplash.com/photo-1521405924368-64c5b84bec60?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1521405924368-64c5b84bec60?q=80&w=600&auto=format&fit=crop" alt="Reserved loungers along the shore" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+
+    <div class="gallery-group reveal">
+      <div class="gallery-group-head">
+        <h2>Dining at Il Faro</h2>
+        <span>03 Photos</span>
+      </div>
+      <div class="gallery-grid">
+        <figure class="wide" data-gallery-item data-category="Dining at Il Faro" data-caption="Rooftop dining terrace at sunset" data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=600&auto=format&fit=crop" alt="Rooftop dining terrace at sunset" loading="lazy" />
+        </figure>
+        <figure data-gallery-item data-category="Dining at Il Faro" data-caption="Candlelit evening service" data-full="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=600&auto=format&fit=crop" alt="Candlelit evening service" loading="lazy" />
+        </figure>
+        <figure data-gallery-item data-category="Dining at Il Faro" data-caption="The chef's tasting menu" data-full="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop" alt="The chef's tasting menu" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+
+    <div class="gallery-group reveal">
+      <div class="gallery-group-head">
+        <h2>Acqua di Sale Spa</h2>
+        <span>04 Photos</span>
+      </div>
+      <div class="gallery-grid">
+        <figure data-gallery-item data-category="Acqua di Sale Spa" data-caption="Spa treatment room" data-full="https://images.unsplash.com/photo-1571417850757-8b02e42a1e78?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1571417850757-8b02e42a1e78?q=80&w=600&auto=format&fit=crop" alt="Spa treatment room" loading="lazy" />
+        </figure>
+        <figure class="tall" data-gallery-item data-category="Acqua di Sale Spa" data-caption="Warm stone massage ritual" data-full="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=600&auto=format&fit=crop" alt="Warm stone massage ritual" loading="lazy" />
+        </figure>
+        <figure data-gallery-item data-category="Acqua di Sale Spa" data-caption="Relaxation lounge" data-full="https://images.unsplash.com/photo-1519821172141-b5d8342664d0?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1519821172141-b5d8342664d0?q=80&w=600&auto=format&fit=crop" alt="Spa relaxation lounge" loading="lazy" />
+        </figure>
+        <figure data-gallery-item data-category="Acqua di Sale Spa" data-caption="Thermal grotto pool" data-full="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?q=80&w=1600&auto=format&fit=crop">
+          <img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?q=80&w=600&auto=format&fit=crop" alt="Thermal grotto pool" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+  <button class="lightbox-arrow prev" id="lightbox-prev" aria-label="Previous image">&#8249;</button>
+  <div class="lightbox-frame">
+    <img id="lightbox-img" src="" alt="" />
+    <div class="lightbox-caption">
+      <span class="cat" id="lightbox-category"></span>
+      <span id="lightbox-caption-text"></span>
+    </div>
+    <div class="lightbox-counter" id="lightbox-counter"></div>
+  </div>
+  <button class="lightbox-arrow next" id="lightbox-next" aria-label="Next image">&#8250;</button>
+</div>
+
+<section class="cta-band">
+  <div class="container">
+    <p class="eyebrow" style="color:rgba(255,255,255,0.75);">Seen Enough?</p>
+    <h2>Come see it in person.</h2>
+    <p>Photos only tell half the story. The rest is the smell of salt air and the sound of the tide.</p>
+    <a href="booking.html" class="btn btn-primary">Book Your Stay</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <strong style="color:var(--sand-light);">Cala Serena</strong>
+          <span>Cliffside Resort &amp; Spa</span>
+        </div>
+        <p>Perched above the turquoise coves of Porto Celeste, Cala Serena is a 42-room retreat where cliffside luxury meets barefoot ease.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PN</a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="booking.html">Book Your Stay</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Guest Info</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="booking.html">Reservations</a></li>
+          <li><a href="amenities.html">Spa &amp; Wellness</a></li>
+          <li><a href="gallery.html">Virtual Tour</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Visit</h4>
+        <ul>
+          <li><strong>Address</strong>Via delle Sirene 14, Porto Celeste, Amalfi Coast, Italy</li>
+          <li><strong>Reservations</strong><a href="tel:+390891234567">+39 089 123 4567</a></li>
+          <li><strong>Email</strong><a href="mailto:stay@calaserena.com">stay@calaserena.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="fine-print">&copy; <span id="year"></span> Cala Serena Resort &amp; Spa. Demo website built for portfolio purposes — all content is fictional.</p>
+      <p>Designed &amp; built by Pranav Mohite</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
